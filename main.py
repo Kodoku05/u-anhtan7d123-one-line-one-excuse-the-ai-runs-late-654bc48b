@@ -5,3 +5,5 @@ LINE = "Sorry I'm late — the lobby kiosk asked if I was human, so I escalated 
 
 with open(os.path.join(OUTPUT_DIR, "entry.txt"), "w", encoding="utf-8") as f:
     f.write(LINE)
+
+# Revised once: the AI runs late — the excuse stands.
